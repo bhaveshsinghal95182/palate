@@ -1,0 +1,127 @@
+/* Glasshouse applied to the repeated-dsa Today screen. Demo overrides only. */
+
+[data-style="glasshouse"] {
+  --paper: #1b2340;
+  --surface: rgba(255, 255, 255, 0.08);
+  --surface-hi: rgba(255, 255, 255, 0.14);
+  --ink: #f4f6fb;
+  --ink-soft: rgba(244, 246, 251, 0.78);
+  --muted: rgba(244, 246, 251, 0.6);
+  --accent: #9ec1ff;
+  --accent-ink: #0b1220;
+  --line: rgba(255, 255, 255, 0.18);
+  --r-md: 18px;
+  --r-lg: 26px;
+  --r-xl: 34px;
+  --float: 0 24px 60px -30px rgba(0, 0, 0, 0.55);
+  --float-sm: 0 16px 40px -24px rgba(0, 0, 0, 0.5);
+  --sink: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --spring: cubic-bezier(0.22, 0.61, 0.36, 1);
+  min-height: 100dvh;
+  background:
+    radial-gradient(70% 42% at 50% 44%, rgba(110, 140, 255, 0.22), transparent 70%),
+    radial-gradient(95% 65% at 12% 0%, #43265a, transparent 62%),
+    radial-gradient(80% 60% at 90% 100%, #0f3d48, transparent 66%),
+    #1b2340;
+}
+
+[data-style="glasshouse"] body {
+  background: transparent;
+}
+[data-style="glasshouse"] body::before {
+  background: none;
+}
+[data-style="glasshouse"] .grain {
+  opacity: 0.22;
+}
+
+[data-style="glasshouse"] .tile,
+[data-style="glasshouse"] .dock,
+[data-style="glasshouse"] .card,
+[data-style="glasshouse"] .answer,
+[data-style="glasshouse"] .group,
+[data-style="glasshouse"] .stat,
+[data-style="glasshouse"] .panel {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06));
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(22px) saturate(1.3);
+  box-shadow:
+    0 24px 60px -30px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+[data-style="glasshouse"] .tile {
+  border-radius: 26px;
+}
+[data-style="glasshouse"] .tile__go {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.24);
+  color: var(--ink);
+}
+[data-style="glasshouse"] .tile__title {
+  color: var(--ink);
+}
+[data-style="glasshouse"] .tile__meta {
+  color: var(--muted);
+}
+
+[data-style="glasshouse"] .primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: 0 18px 44px -18px rgba(158, 193, 255, 0.65);
+}
+[data-style="glasshouse"] .primary svg {
+  color: var(--accent-ink);
+}
+
+[data-style="glasshouse"] .dock {
+  border-radius: 24px;
+}
+[data-style="glasshouse"] .dock__travel,
+[data-style="glasshouse"] .rail__travel {
+  background: rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.32);
+}
+[data-style="glasshouse"] .dock__item {
+  color: var(--muted);
+}
+[data-style="glasshouse"] .dock__item.is-active {
+  color: var(--ink);
+}
+
+[data-style="glasshouse"] .headline__num {
+  background: linear-gradient(180deg, #ffffff, #9ec1ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+[data-style="glasshouse"] .headline__label,
+[data-style="glasshouse"] .foot__row,
+[data-style="glasshouse"] .strip__label {
+  color: var(--muted);
+}
+[data-style="glasshouse"] .week i {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: none;
+}
+[data-style="glasshouse"] .week i.on {
+  background: var(--accent);
+  box-shadow: 0 0 0 3px rgba(158, 193, 255, 0.18);
+}
+[data-style="glasshouse"] .week i.now {
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.45);
+}
+[data-style="glasshouse"] .bar {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+}
+[data-style="glasshouse"] .bar i {
+  background: var(--accent);
+}
+[data-style="glasshouse"] .ring__track {
+  stroke: rgba(255, 255, 255, 0.16);
+}
+[data-style="glasshouse"] .ring__bar {
+  stroke: var(--accent);
+}
+[data-style="glasshouse"] .strip__count b {
+  color: var(--ink);
+}

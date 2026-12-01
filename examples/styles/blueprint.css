@@ -1,0 +1,135 @@
+/* Blueprint applied to the repeated-dsa Today screen. Demo overrides only. */
+
+[data-style="blueprint"] {
+  --paper: #f2f5f8;
+  --surface: #ffffff;
+  --surface-hi: #ffffff;
+  --ink: #12202e;
+  --ink-soft: #33475b;
+  --muted: #5b6b7c;
+  --accent: #1f5fbf;
+  --accent-ink: #ffffff;
+  --line: #c7d3de;
+  --r-sm: 0px;
+  --r-md: 0px;
+  --r-lg: 0px;
+  --r-xl: 0px;
+  --float: none;
+  --float-sm: none;
+  --sink: none;
+  --spring: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+[data-style="blueprint"] body {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(rgba(18, 32, 46, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 32, 46, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+[data-style="blueprint"] body::before {
+  background: none;
+}
+[data-style="blueprint"] .grain {
+  opacity: 0.12;
+}
+
+[data-style="blueprint"] .tile,
+[data-style="blueprint"] .card,
+[data-style="blueprint"] .answer,
+[data-style="blueprint"] .group,
+[data-style="blueprint"] .stat,
+[data-style="blueprint"] .panel {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+[data-style="blueprint"] .tile__go {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+[data-style="blueprint"] .tile__title {
+  font-weight: 600;
+}
+[data-style="blueprint"] .tile__meta {
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 11px;
+}
+
+[data-style="blueprint"] .primary {
+  background: var(--accent);
+  border-radius: 0;
+  box-shadow: none;
+  font-family: "Geist Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+[data-style="blueprint"] .headline__num {
+  font-family: "Geist Mono", monospace;
+  letter-spacing: -0.05em;
+}
+[data-style="blueprint"] .headline__label,
+[data-style="blueprint"] .foot__row,
+[data-style="blueprint"] .strip__label,
+[data-style="blueprint"] .strip__count {
+  font-family: "Geist Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 10px;
+}
+
+[data-style="blueprint"] .dock {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+[data-style="blueprint"] .dock__travel,
+[data-style="blueprint"] .rail__travel {
+  background: rgba(31, 95, 191, 0.08);
+  border-radius: 0;
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+[data-style="blueprint"] .dock__item {
+  border-radius: 0;
+}
+
+[data-style="blueprint"] .week i {
+  width: 9px;
+  height: 9px;
+  border-radius: 0;
+  background: rgba(18, 32, 46, 0.12);
+  box-shadow: none;
+}
+[data-style="blueprint"] .week i.on {
+  background: var(--accent);
+  box-shadow: none;
+}
+[data-style="blueprint"] .week i.now {
+  border-radius: 0;
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+[data-style="blueprint"] .bar {
+  background: #dbe4ec;
+  border-radius: 0;
+  box-shadow: none;
+}
+[data-style="blueprint"] .bar i {
+  background: var(--accent);
+  border-radius: 0;
+}
+[data-style="blueprint"] .ring__track {
+  stroke: #d5dfe8;
+}
+[data-style="blueprint"] .ring__bar {
+  stroke: var(--accent);
+  filter: none;
+}
